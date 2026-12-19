@@ -17,13 +17,13 @@ jobs:
     strategy:
       matrix:
         ghc: ["9.8", "9.6"]
-        cabal: ["3.10"]
+        cabal: ["3.16"]
     name: Test hoauth2 on GHC ${{ matrix.ghc }}
 
     steps:
       - uses: actions/checkout@v3
 
-      - uses: haskell/actions/setup@v2
+      - uses: haskell-actions/setup@v2
         with:
           ghc-version: ${{ matrix.ghc }}
           cabal-version: ${{ matrix.cabal }}
