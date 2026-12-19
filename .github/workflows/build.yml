@@ -12,7 +12,7 @@ jobs:
     strategy:
       matrix:
         ghc: ["9.8", "9.6"]
-        cabal: ["3.10"]
+        cabal: ["3.16"]
     name: Build hoauth2 on GHC ${{ matrix.ghc }}
 
     steps:
