@@ -1,5 +1,11 @@
 # hoauth2 Changelog
 
+## 2.15.3 (2026-12-18)
+
+- Dependency changes
+  - Allow `base64` 2.x.
+  - Allow `crypton` 2.x.
+
 ## 2.15.2 (2026-08-10)
 
 - Dependency changes

@@ -1,5 +1,10 @@
 # hoauth2-provider Changelog
 
+## 0.9.3 (2026-12-18)
+
+- Allow `crypton` 2.x.
+- No API changes.
+
 ## 0.9.2 (2026-08-10)
 
 - Relax `crypton` upper bound to support `crypton-1.1.x`.
