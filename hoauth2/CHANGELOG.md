@@ -1,5 +1,11 @@
 # hoauth2 Changelog
 
+## 2.15.4 (2026-12-24)
+
+- Dependency changes
+  - Allow `aeson` 2.3.
+
+
 ## 2.15.3 (2026-12-18)
 
 - Dependency changes
