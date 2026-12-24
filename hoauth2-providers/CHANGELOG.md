@@ -1,5 +1,11 @@
 # hoauth2-provider Changelog
 
+## 0.9.4 (2026-12-24)
+
+- Allow `aeson` 2.3.
+- No API changes.
+
+
 ## 0.9.3 (2026-12-18)
 
 - Allow `crypton` 2.x.
